@@ -1,8 +1,5 @@
 # EXP.No.8 – REPRODUCING AN IMAGE USING PROMPTS FOR IMAGE GENERATION
 
-### DATE: 6/12/26
-### REGISTER NUMBER: 212225040318
-
 ## AIM
 
 To demonstrate the ability of text-to-image generation tools to reproduce an existing image by crafting precise prompts. The goal is to identify key elements within the image and use these details to generate an image as close as possible to the original.
